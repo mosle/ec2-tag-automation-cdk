@@ -1,0 +1,23 @@
+{
+  "name": "@ec2-tag-automation/lambda",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@aws-sdk/client-ec2": "^3.600.0",
+    "@aws-sdk/client-ssm": "^3.600.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.134",
+    "@types/node": "^20.11.0",
+    "aws-sdk-client-mock": "^4.1.0",
+    "esbuild": "^0.25.6",
+    "typescript": "^5.3.3",
+    "vitest": "^2.0.5"
+  }
+}

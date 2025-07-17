@@ -1,0 +1,21 @@
+{
+  "name": "ec2-tag-automation-cdk",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "yarn@4.9.2",
+  "workspaces": [
+    "infra",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "yarn workspaces foreach -A run build",
+    "deploy": "yarn workspace infra deploy",
+    "test": "yarn workspaces foreach -A run test",
+    "esbuild": "npx esbuild"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "vitest": "^2.0.5"
+  }
+}
